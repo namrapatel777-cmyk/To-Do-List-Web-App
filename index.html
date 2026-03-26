@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do List</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <h1><i class="fa-solid fa-check-double"></i> To-Do List</h1>
+        </header>
+
+        <!-- Input Section -->
+        <section class="input-section">
+            <div class="input-group">
+                <input type="text" id="task-input" placeholder="What needs to be done?" autocomplete="off" />
+                <button id="add-btn" aria-label="Add task" title="Add task">
+                    <i class="fa-solid fa-plus"></i> Add
+                </button>
+            </div>
+        </section>
+
+        <!-- Filters Section -->
+        <section class="filters-section">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </section>
+
+        <!-- Task List Section -->
+        <section class="list-section">
+            <ul id="task-list" class="task-list">
+                <!-- Tasks will be uniquely rendered here -->
+            </ul>
+            
+            <!-- Empty State Message -->
+            <div id="empty-state" class="empty-state">
+                <div class="empty-icon">
+                    <i class="fa-regular fa-clipboard"></i>
+                </div>
+                <p>No tasks yet. Add one!</p>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="app-footer">
+            <span id="task-count">0 tasks total</span>
+            <button id="clear-completed-btn" class="clear-btn">
+                <i class="fa-solid fa-trash-can"></i> Clear Completed
+            </button>
+        </footer>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
