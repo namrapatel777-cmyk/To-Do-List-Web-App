@@ -43,6 +43,11 @@ Alternatively, you could serve it locally via a live server extension in your pr
 - `styles.css`: All styling, variables, custom checkboxes, and animations.
 - `script.js`: State management, event listeners, rendering logic, and local storage integration.
 
-## License
+# Screenshots
+## Initial-Page
+<img width="1905" height="871" alt="image" src="https://github.com/user-attachments/assets/a47c56f5-df2e-4b1b-84a2-59b0c2ae81f8" />
 
-This project is open-source and free to use or modify.
+## Task-Added
+<img width="1904" height="879" alt="image" src="https://github.com/user-attachments/assets/7b64381b-2735-4297-8f80-ca485ba59dfc" />
+
+
